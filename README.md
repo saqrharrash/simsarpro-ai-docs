@@ -146,6 +146,18 @@ php artisan queue:work            # لمعالجة واتساب + embeddings
 
 ---
 
+## لقطات الشاشة
+
+| الصفحة الرئيسية | المحاكي المباشر |
+|---|---|
+| ![الصفحة الرئيسية](screenshots/landing.png) | ![محاكي واتساب](screenshots/demo-simulator.png) |
+
+| لوحة التحكم | صندوق الوارد | العقارات |
+|---|---|---|
+| ![لوحة التحكم](screenshots/dashboard.png) | ![صندوق الوارد](screenshots/inbox.png) | ![العقارات](screenshots/properties.png) |
+
+---
+
 ## خارطة الطريق
 
 - [ ] ربط WhatsApp Cloud API فعلي (قوالب Meta)
