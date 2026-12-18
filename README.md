@@ -172,3 +172,16 @@ php artisan queue:work            # لمعالجة واتساب + embeddings
 **بُني بواسطة [Devin](https://devin.ai)** — Cognition AI
 
 </div>
+
+
+---
+
+<div dir="rtl">
+
+## 🔗 المعرض الرقمي الكامل
+
+هذا المشروع جزء من معرض **صقر هراش** للأنظمة الرقمية — استعرض المزيد من الأنظمة والمشاريع مع صور تفصيلية وروابط تجريبية:
+
+**[srhdeveloper.vercel.app — معرض الأنظمة الرقمية](https://srhdeveloper.vercel.app)**
+
+</div>
